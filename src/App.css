@@ -1,0 +1,44 @@
+.blog-logo {
+  display: block;
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto;
+  border: dotted; 
+  border-color: #0a2342; 
+}
+
+body {
+  background-color: #95d8eb;
+  border: double;
+  border-color: #0076be;
+  border-radius: 10px;
+}
+
+Header {
+  text-align: center;
+  font-family: cursive;
+  color: #0a2342;
+}
+
+Article {
+  display: block;
+  border: dotted;
+  text-align: center;
+  border-color: #0076be;
+  border-radius: 10px;
+  margin: 50px;
+  color: #0a2342; 
+  font-family: cursive;
+}
+
+h3 {
+  background-color: #b3ebf2;
+}
+
+p {
+  display: block;
+  text-align: center;
+  margin-top: 50px;
+  font-family: cursive;
+}
